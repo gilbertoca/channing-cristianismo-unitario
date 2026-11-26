@@ -1,0 +1,20 @@
+= Cristianismo Unitário: Discurso de 1819
+William Ellery Channing
+:doctype: book
+:lang: pt-BR
+:toc: left
+:toc-title: Sumário
+:toclevels: 2
+:numbered:
+:icons: font
+
+[preface]
+== Apresentação
+Transcrição e tradução em AsciiDoc do famoso discurso de Baltimore (1819) de William Ellery Channing.
+
+include::00-introducao-e-hermeneutica.adoc[]
+include::01-unidade-de-deus.adoc[]
+include::02-unidade-e-subordinacao-de-cristo.adoc[]
+include::03-carater-moral-de-deus.adoc[]
+include::04-mediacao-de-cristo.adoc[]
+include::05-conclusao-e-liberdade-crista.adoc[]
