@@ -1,3 +1,43 @@
-== Princípios de Interpretação das Escrituras
+== Introdução e Princípios de Interpretação das Escrituras
 
-Principios de razão, linguagem e hermenêutica aplicados à Bíblia.
+O sermão *Cristianismo Unitário* foi proferido por William Ellery Channing em 5 de maio de 1819, na ordenação do Rev. Jared Sparks em Baltimore [1]. Diante das constantes acusações e preconceitos direcionados à fé unitária, Channing optou por expor abertamente os princípios hermenêuticos e teológicos que fundamentam o movimento [1].
+
+=== Contexto e Propósito do Discurso
+
+As circunstâncias peculiares desta ocasião exigem um desvio do curso habitualmente seguido pelos pregadores na ordenação de um irmão no ministério sagrado [1]. É costume tratar da natureza, do propósito e dos deveres do ministério cristão [1]. Contudo, um ministro está sendo entregue a uma sociedade religiosa cujas peculiaridades de opinião têm atraído muitos comentários e repreensões [1]. 
+
+Muitos cristãos sinceros temem que as solenidades deste dia deem influência a princípios que consideram falsos e prejudiciais [1]. Respeitando esses receios e acreditando que se baseiam em equívocos, torna-se um dever expor, com a maior clareza possível, os sentimentos distintivos da nossa fé [1].
+
+O discurso organiza-se sob duas divisões fundamentais [2]:
+
+. **Os princípios adotados na interpretação das Escrituras** [2].
+. **As doutrinas doutrinárias centrais que as Escrituras, assim interpretadas, ensinam claramente** [2].
+
+=== A Autoridade das Escrituras
+
+Consideramos as Escrituras como o registro das revelações sucessivas de Deus à humanidade, e particularmente da última e mais perfeita revelação de Sua vontade por meio de Jesus Cristo [2]. Qualquer doutrina que nos pareça claramente ensinada nas Escrituras, nós a recebemos sem reserva ou exceção [2].
+
+Entretanto, não atribuímos igual importância a todos os livros desta coleção [2]. Nossa religião reside principalmente no Novo Testamento [2]. A dispensação de Moisés, comparada à de Jesus, é considerada como adaptada à infância da raça humana — uma preparação para um sistema mais nobre [2]. Jesus Cristo é o único mestre dos cristãos, e tudo o que ele ensinou, seja em seu ministério pessoal ou por seus Apóstolos inspirados, possui autoridade divina e constitui a regra de nossas vidas [2].
+
+=== O Uso da Razão na Interpretação Bíblica
+
+A autoridade atribuída às Escrituras exige que as estudemos com peculiar cuidado e investiguemos com rigor os princípios de interpretação para determinar seu verdadeiro significado [3]. Somos frequentemente acusados de fazer um uso injustificado da razão, exaltando a sabedoria humana acima da revelação divina [3].
+
+[quote, William Ellery Channing]
+____
+Nosso princípio fundamental na interpretação da Escritura é este: a Bíblia é um livro escrito para os homens, na linguagem dos homens, e seu significado deve ser buscado da mesma maneira que o de outros livros [4].
+____
+
+Cremos que Deus, ao falar à raça humana, conforma-se às regras estabelecidas da fala e da escrita humana [4]. Todos os livros e conversas exigem do leitor ou ouvinte o exercício constante da razão, pois o sentido exato só é obtido por meio de comparação contínua e inferência [4].
+
+A linguagem humana admite variadas interpretações; cada palavra e frase deve ser modificada e explicada segundo [4]:
+
+* O assunto discutido [4];
+* Os propósitos, sentimentos e circunstâncias do autor [4];
+* O gênio e os idiomatismos da língua utilizada [4].
+
+=== A Harmonia da Revelação com a Natureza
+
+Selecionamos a interpretação que se harmoniza com a natureza do assunto, com o estado do escritor, com o contexto da passagem, com o teor geral da Escritura, com o caráter conhecido de Deus e com as leis evidentes da natureza [5].
+
+Deus jamais contradiz em uma parte da Escritura o que ensina em outra, e jamais contradiz na revelação o que ensina em Suas obras e na Providência [5]. Raciocinamos sobre a Bíblia precisamente como os juristas fazem em relação à Constituição: limitando uma provisão por outras e fixando o sentido das partes ao investigar o espírito geral do documento e a intenção de seus autores [5]. Sem esses princípios de interpretação, a própria autoridade divina das Escrituras não poderia ser defendida racionalmente [5].
